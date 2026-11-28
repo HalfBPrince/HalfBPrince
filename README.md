@@ -16,7 +16,7 @@ $\color{#735978}{Please,~check~out~my~strawpage~for~more~info.~It's~almost~finis
   <br><br><br><br><br>
 <img src="severus legs.png" width="350" align="left">
 <p align="center">
-$\color{#795865}{October--I've~been~feeling~angry~for~the~past~few~weeks,}$
+$\color{#795865}{November--I've~been~feeling~angry~for~the~past~few~weeks,}$
 <p align="center">
 $\color{#795865}{~meaning~it~is~possible~i~might~snap~at~you,~silly~reason~or~not.}$
 <p align="center">
