@@ -16,9 +16,9 @@ $\color{#735978}{Please,~check~out~my~strawpage~for~more~info.~It's~almost~finis
   <br><br><br><br><br>
 <img src="severus legs.png" width="350" align="left">
 <p align="center">
-$\color{#795865}{December--I~haven't~been~feeling~mentally~well~more~than~usual~for~multiple~weeks~now,}$
+$\color{#795865}{December--I~haven't~been~feeling~mentally~well~more~than~usual}$
 <p align="center">
-$\color{#795865}{~meaning~i~avoid~talking~with~anyone.}$
+$\color{#795865}{for~multiple~weeks~now,~meaning~i~avoid~talking~with~anyone.}$
 <p align="center">
 $\color{#75615C}{PT's~𝓢.~𝓢𝓷𝓪𝓹𝓮→~~𝚙𝚝-𝚜𝚑𝚒𝚙-𝚗𝚘𝚖𝚒𝚗𝚊𝚝𝚒𝚘𝚗𝚜~||~𝚙𝚝-𝚘𝚏-𝚊𝚠𝚎𝚜𝚘𝚖𝚎𝚗𝚎𝚜𝚜.}$
 <p align="center">
